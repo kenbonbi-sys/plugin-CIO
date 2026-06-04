@@ -1,0 +1,17 @@
+{
+  "name": "momo-cio-academy",
+  "owner": {
+    "name": "CIO Academy (MoMo)"
+  },
+  "metadata": {
+    "description": "Marketplace hosting the CIO Academy plugin (e-learning design, market research, and the CIO Buddy Workflow V2 production system).",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "cio-academy",
+      "source": "./",
+      "description": "MoMo CIO Academy toolkit: e-learning course design, market research, and the CIO Buddy Workflow V2 production system."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "cio-academy",
+  "version": "0.1.0",
+  "description": "MoMo CIO Academy toolkit: e-learning course design, market research, and the CIO Buddy Workflow V2 production system.",
+  "author": {
+    "name": "CIO Academy (MoMo)"
+  },
+  "keywords": [
+    "elearning",
+    "market-research",
+    "instructional-design",
+    "momo",
+    "cio-academy",
+    "workflow"
+  ]
+}
